@@ -6,7 +6,7 @@ Script catches everything after the first '/' as the DL-Target and passes this t
 
 http://domain.com:[Port]/[DL-Target]::[arg1]::[argX]
 
-after the URL you can pass options to change the behaviour of the DL:
+after the URL you can pass arguments to change the behaviour of the DL:
 * list = download a playlist behind [DL-Target]
 * debug = be verbose, spit out infos in the backend (tty) and frontend (html)
 * nodl = do not launch a chil-process and skipp the DL
